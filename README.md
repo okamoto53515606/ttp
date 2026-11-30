@@ -184,7 +184,7 @@ uv run python build.py
 
 ### 自動（毎月）
 
-`.github/workflows/update-deps.yml` が **毎月 1 日 3:00 JST** に動きます。
+`.github/workflows/update-deps.yml` が **毎月 2 日 3:00 JST**（1 日 18:00 UTC）に動きます。
 
 1. `uv lock --upgrade` で依存を最新化
 2. スモークチェック・依存の脆弱性チェック
@@ -228,7 +228,7 @@ gh release create vX.Y.Z "dist/ttp-X.Y.Z.zip" `
   同梱されるランタイムは **ビルド時点の最新パッチ** です。
   `.python-version` は `3.14` にしてあり、古いパッチに固定されません。
 - **依存パッケージ**: `boto3` / `cryptography` などは `uv.lock` で固定し、
-  **毎月 1 日に自動で更新**してパッチリリースします。
+  **毎月 2 日に自動で更新**してパッチリリースします。
 - **依存の脆弱性検査**: CI（push / PR）、月次更新、リリース前の 3 か所で
   `pip-audit` を実行し、検出した場合はビルド・リリースを止めます。
 - **TLS の CA**: `certifi` は使わず、`botocore` 同梱の CA バンドルで検証しています。
