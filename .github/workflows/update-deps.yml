@@ -1,7 +1,7 @@
 name: Monthly dependency update
 
 on:
-  # 毎月 1 日 03:00 JST (18:00 UTC)
+  # 毎月 2 日 03:00 JST（cron は UTC 基準。1 日 18:00 UTC = JST 2 日 03:00）
   schedule:
     - cron: "0 18 1 * *"
   workflow_dispatch:
