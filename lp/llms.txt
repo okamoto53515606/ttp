@@ -10,6 +10,7 @@
 
 - 正式名称: TTP (Tera Term Pilot)
 - 種別: Windows デスクトップアプリケーション（Python / Tkinter、PyInstaller で exe 化）
+- 位置づけ: Tera Term 5 で削除された LogMeTT の代替（接続先ランチャー）
 - 対応 OS: Windows 11
 - 前提: Tera Term 4 または 5（ttpmacro.exe）。AWS 接続機能を使う場合のみ Session Manager プラグイン
 - ライセンス: MIT（商用利用可）
@@ -50,7 +51,7 @@
 - [踏み台経由の自動ログイン](https://ttpilot.okamomedia.tokyo/guide/bastion/): 踏み台 → 対象ホストの2段接続を設定項目で表現する方法と制限
 - [マクロにパスワードを書かない3つの方法](https://ttpilot.okamomedia.tokyo/guide/no-plaintext/): 平文・getpassword・TTP の比較。TTP が守れる範囲と守れない範囲
 - [TeraTerm Menu と TTP の違い](https://ttpilot.okamomedia.tokyo/compare/teraterm-menu/): 同梱ランチャーとの比較
-- [LogMeTT は Tera Term 5.0 で削除されました](https://ttpilot.okamomedia.tokyo/compare/logmett/): 削除の経緯と移行手順
+- [LogMeTT の代替と移行手順](https://ttpilot.okamomedia.tokyo/compare/logmett/): Tera Term 5.0 で LogMeTT が削除された経緯、代替手段の比較、TTP への移行手順
 - [RLogin と TTP の使い分け](https://ttpilot.okamomedia.tokyo/compare/rlogin/): ターミナルを変えるか、入口だけ変えるか
 - [SSM で EC2 に接続する](https://ttpilot.okamomedia.tokyo/aws/ssm/): Session Manager の手順と最小 IAM 権限
 - [ECS Exec で Fargate タスクに入る](https://ttpilot.okamomedia.tokyo/aws/ecs-exec/): タスクロールを含む必要権限

@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LogMeTT は Tera Term 5.0 で削除されました — 代替と移行</title>
-<meta name="description" content="Tera Term 5.0（2023年10月）で LogMeTT と TTLEditor がインストーラから削除されました。ソース非公開のため復活していません。代替手段と、TTP への移行手順をまとめます。">
+<title>LogMeTT は Tera Term 5.0 で削除されました｜代替ツールと移行手順</title>
+<meta name="description" content="Tera Term 5.0（2023年10月）で LogMeTT と TTLEditor がインストーラから削除されました。ソース非公開のため復活していません。LogMeTT の代替手段と、TTP（Tera Term Pilot）への移行手順をまとめます。">
 <link rel="canonical" href="https://ttpilot.okamomedia.tokyo/compare/logmett/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0b6b7a">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="TTP (Tera Term Pilot)">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:title" content="LogMeTT は Tera Term 5.0 で削除されました — 代替と移行">
+<meta property="og:title" content="LogMeTT は Tera Term 5.0 で削除されました｜代替ツールと移行手順">
 <meta property="og:description" content="Tera Term 5.0 で LogMeTT と TTLEditor は同梱されなくなりました。代替手段と移行手順をまとめます。">
 <meta property="og:url" content="https://ttpilot.okamomedia.tokyo/compare/logmett/">
 <meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style-20261201.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -27,7 +27,7 @@
       "description": "Tera Term 5.0 で LogMeTT と TTLEditor が削除された経緯と、代替手段・移行手順をまとめる。",
       "inLanguage": "ja",
       "datePublished": "2026-11-14",
-      "dateModified": "2026-11-14",
+      "dateModified": "2026-12-01",
       "author": { "@type": "Person", "name": "okamo", "url": "https://www.okamomedia.tokyo/" },
       "publisher": { "@type": "Organization", "name": "okamomedia" },
       "mainEntityOfPage": "https://ttpilot.okamomedia.tokyo/compare/logmett/",
@@ -53,13 +53,14 @@
       <img src="/favicon.svg" alt="" width="24" height="24">
       <span class="brand-text">TTP<small>Tera Term Pilot</small></span>
     </a>
+    <a class="btn btn-sm header-cta" href="https://github.com/okamoto53515606/ttp/releases/latest">ダウンロード</a>
     <nav class="nav" aria-label="サイト内メニュー">
       <a href="/guide/macro/">できること</a>
       <a href="/guide/no-plaintext/">パスワード</a>
       <a href="/compare/teraterm-menu/">比較</a>
+      <a href="/compare/logmett/">LogMeTT 代替</a>
       <a href="/aws/ssm/">AWS</a>
       <a href="/security/">セキュリティ</a>
-      <a class="btn btn-sm" href="https://github.com/okamoto53515606/ttp/releases/latest">ダウンロード</a>
     </nav>
   </div>
 </header>
@@ -80,7 +81,17 @@
     <p class="lead">
       Tera Term を 5 系に上げたあと、マクロのランチャーが見当たらない。
       それは気のせいではなく、<strong>LogMeTT がインストーラから削除された</strong>ためです。
+      このページでは、LogMeTT の代替になる手段と、登録していた接続先を TTP に移す手順をまとめます。
     </p>
+
+    <div class="callout">
+      <p>
+        <strong>代替の選択肢は、おもに 3 つです。</strong>
+        同梱の <a href="/compare/teraterm-menu/">TeraTerm Menu</a> を使う。ターミナルごと
+        <a href="/compare/rlogin/">RLogin</a> に移る。Tera Term はそのままに、入口だけ TTP に置き換える。
+        このページでは、3 つ目の TTP への移行手順を中心にまとめます。
+      </p>
+    </div>
 
     <h2>何が起きたのか</h2>
     <p>2023年10月15日の Tera Term 5.0 で、LogMeTT・TTLEditor・Collector がインストーラから削除されました。公式の「Tera Term 5 への移行」ページには、次のように明記されています。</p>
@@ -158,9 +169,20 @@
       </a>
     </div>
 
-    <p class="updated">最終更新: 2026年11月14日 / 引用元: Tera Term「Tera Term 5 への移行」「変更履歴」</p>
+    <p class="updated">最終更新: 2026年12月1日 / 引用元: Tera Term「Tera Term 5 への移行」「変更履歴」</p>
   </div>
 </article>
+
+<div class="cta">
+  <div class="wrap">
+    <h2>LogMeTT の代わりに、TTP を試す</h2>
+    <p class="lead">zip を解凍するだけで動きます。接続先を登録すれば、LogMeTT と同じ「一覧から選んでつなぐ」操作がそのままできます。</p>
+    <div class="cta-actions">
+      <a class="btn" href="https://github.com/okamoto53515606/ttp/releases/latest">最新版をダウンロード</a>
+      <a class="btn btn-ghost" href="/">TTP の概要を見る</a>
+    </div>
+  </div>
+</div>
 </main>
 
 <footer class="site-footer">
