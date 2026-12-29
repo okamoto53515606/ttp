@@ -3,7 +3,8 @@
 resources/ttp.svg と同じ図柄（ひし形 + 白い t）を Pillow で描画し、
 Windows 用の resources/ttp.ico と、Tkinter 用の resources/ttp.png を生成する。
 
-使い方: uv run python scripts/make_icon.py
+使い方: uv run --with pillow python scripts/make_icon.py
+Pillow はアイコン再生成時のみ使うため dev 依存には入れず、都度取得する。
 色や文字を変えたいときは FILL / LETTER を編集して再実行する。
 """
 
